@@ -511,7 +511,7 @@ export default function App() {
         <FilterableItem tags={["computer_graphics", "technical_art"]} activeIds={activeIds}>
           <ProjectCard
             title="Fire Particle System"
-            description="OpenGL implementation of a fire particle system including heat transfer dynamics."
+            description="Responsible for developing OpenGL particle system including heat transfer dynamics."
             tags={["computer_graphics", "technical_art"]}
             date="Nov 2025 - Dec 2025"
             software="C++, OpenGL, GLSL"
