@@ -459,14 +459,14 @@ export default function App() {
 
         <FilterableItem tags={["computer_graphics", "technical_art"]} activeIds={activeIds}>
           <ProjectCard
-            title="Mesh Slicer"
-            description="Implemented a real-time Unity mesh slicing system that operates on triangulated geometry."
+            title="Mesh Slicer V2"
+            description="Implemented a real-time Unity mesh slicing system that operates on triangulated geometry. Features artist-configurable interior materials."
             tags={["computer_graphics", "technical_art"]}
-            date="May 2026 - Aug 2026"
+            date="May 2026 - Dec 2026"
             software="Unity, C#"
             media={{
               type: "video",
-              webm: asset("images/mesh_slicer.webm"),
+              webm: asset("images/mesh_slicer_v2.webm"),
               poster: asset("images/mesh_slicer_demo-poster.jpg"),
             }}
             link="https://github.com/skyha27/mesh-slicer-2026-05-23_11-52-17"
